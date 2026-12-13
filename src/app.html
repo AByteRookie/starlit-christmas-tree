@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>星愿圣诞树 · Merry Christmas</title>
+<style>@styles</style>
+</head>
+<body>
+<main id="world">
+<img id="land" src="data:image/png;base64,@landscape" alt="">
+<canvas id="tree" aria-label="可拖动旋转和缩放的三维圣诞树，点击树顶星星或礼盒试试"></canvas>
+<canvas id="fx"></canvas>
+</main>
+<header>
+<div id="title">
+<h1 lang="en">Merry Christmas</h1>
+<div class="caption">星愿圣诞树</div>
+</div>
+<nav aria-label="体验设置">
+<button id="sound" class="circle" title="开启音乐" aria-label="开启音乐" data-icon="mute"></button>
+<button id="full" class="circle" title="全屏" aria-label="全屏" data-icon="full"></button>
+<button id="help" class="circle" title="玩法指南" aria-label="玩法指南" data-icon="help"></button>
+<button id="hands" class="gold" data-icon="hand"><span>开启手势</span></button>
+</nav>
+</header>
+<aside id="monitor" hidden>
+<video id="camera" playsinline muted autoplay></video><canvas id="skeleton" width="320" height="240"></canvas>
+<div id="tracking" aria-live="polite"></div>
+<button id="stop" aria-label="关闭摄像头" data-icon="close"></button>
+<button id="legend">查看手势</button>
+</aside>
+<div id="notice" role="status"></div>
+<footer>
+<section id="themes" aria-label="切换配色">
+<div id="themeName">鎏金圣诞</div>
+<div id="swatches">
+<button aria-pressed="true" title="鎏金圣诞" aria-label="鎏金圣诞"></button>
+<button aria-pressed="false" title="冰雪蓝调" aria-label="冰雪蓝调"></button>
+<button aria-pressed="false" title="玫瑰星梦" aria-label="玫瑰星梦"></button>
+</div>
+</section>
+<section id="controls">
+<div id="tip"><span>拖动旋转</span><b>·</b><span id="zoomHint">滚轮缩放</span><b>·</b>点击礼盒拆惊喜</div>
+<div class="dock">
+<button id="scatter" data-icon="spark"><span>化作星河</span></button>
+<button id="love" data-icon="heart"><span>爱心绽放</span></button>
+<button id="boom" data-icon="fire"><span>放烟花</span></button>
+<i></i>
+<button id="photo" data-icon="photo"><span>挂照片</span></button>
+<button id="wish" data-icon="wish"><span>写心愿</span></button>
+</div>
+</section>
+<button id="save" data-icon="save">保存贺卡</button>
+</footer>
+<dialog id="panel" aria-labelledby="heading">
+<div class="inner">
+<button id="close" data-icon="close" aria-label="关闭"></button>
+<div class="seal" id="symbol"></div>
+<h2 id="heading"></h2>
+<div id="content"></div>
+</div>
+</dialog>
+<noscript>请在浏览器中启用 JavaScript。</noscript>
+@weights
+<script>@app</script>
+<!-- Original interactive winter scene. Method reference: https://github.com/moleculemmeng020425/christmas-tree
+MediaPipe Tasks Vision and Hand Landmarker (Google, Apache 2.0), Three.js (MIT), Great Vibes (OFL).
+@licenses -->
+</body></html>

@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+/demo.html
+/星愿圣诞树.html
+/starlit-christmas-tree.html
+/dist/

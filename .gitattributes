@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.task binary
+*.png binary
+assets/Apache-2.0.txt -text
